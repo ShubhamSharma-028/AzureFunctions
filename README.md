@@ -409,4 +409,3 @@ builder.Services.AddHttpClient("ParticipantApi", client =>
 
 ## License
 
-MIT
